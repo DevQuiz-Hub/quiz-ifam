@@ -1,0 +1,582 @@
+{
+  "settings": {
+    "show_explanation": true,
+    "shuffle_questions": true,
+    "shuffle_options": true,
+    "show_progress": true
+  },
+  "questions": [
+
+  {
+    "id": "infancia_q1",
+    "type": "single_choice",
+    "question": "Los principios básicos de la Convención sobre los Derechos del Niño incluyen todas estas opciones excepto una:",
+    "options": [
+      "La no discriminación.",
+      "La educación superior.",
+      "El interés superior del niño.",
+      "La participación."
+    ],
+    "correct_answer": "La educación superior.",
+    "explanation": "La Convención sobre los Derechos del Niño (1989) establece cuatro principios básicos: la no discriminación, el interés superior del niño, el derecho a la vida, la supervivencia y el desarrollo, y la participación. La educación superior no figura entre ellos.",
+    "meta": {
+      "tema": "Marco normativo, familia y centros de atención a la infancia",
+      "original_question_number": 1,
+      "correct_letter": "b"
+    },
+    "correct_index": 1
+  },
+  {
+    "id": "infancia_q2",
+    "type": "single_choice",
+    "question": "¿Cuál de estos es el primer instrumento internacional jurídicamente vinculante para proteger los derechos de la infancia?",
+    "options": [
+      "La Declaración Universal de los Derechos Humanos.",
+      "La Convención sobre los Derechos del Niño.",
+      "La Declaración de Ginebra.",
+      "La Declaración de los Derechos del Niño."
+    ],
+    "correct_answer": "La Convención sobre los Derechos del Niño.",
+    "explanation": "A diferencia de la Declaración de 1959 (que era una resolución sin valor legal vinculante), la Convención sobre los Derechos del Niño aprobada por la ONU en 1989 es un tratado internacional vinculante que obliga legalmente a cumplirlo a los países que la ratificaron.",
+    "meta": {
+      "tema": "Marco normativo, familia y centros de atención a la infancia",
+      "original_question_number": 2,
+      "correct_letter": "b"
+    },
+    "correct_index": 1
+  },
+  {
+    "id": "infancia_q3",
+    "type": "single_choice",
+    "question": "¿Cuál de las siguientes leyes españolas sobre protección a la infancia es más reciente?",
+    "options": [
+      "La Ley Orgánica de protección integral a la infancia y la adolescencia frente a la violencia.",
+      "La Ley Orgánica de Protección Jurídica del Menor.",
+      "La Ley de Protección Integral de la Infancia.",
+      "La Constitución Española."
+    ],
+    "correct_answer": "La Ley Orgánica de protección integral a la infancia y la adolescencia frente a la violencia.",
+    "explanation": "En el temario normativo estatal se recogen la Constitución Española (1978), la Ley Orgánica de Protección Jurídica del Menor (1996, modificada en 2015) y la Ley Orgánica de protección integral a la infancia y la adolescencia frente a la violencia (2021), siendo esta última la más reciente de las citadas.",
+    "meta": {
+      "tema": "Marco normativo, familia y centros de atención a la infancia",
+      "original_question_number": 3,
+      "correct_letter": "a"
+    },
+    "correct_index": 0
+  },
+  {
+    "id": "infancia_q4",
+    "type": "single_choice",
+    "question": "¿Qué documento de 1924 fue adoptado por la Sociedad de Naciones?",
+    "options": [
+      "La Convención sobre los Derechos del Niño.",
+      "La Declaración de Ginebra de los Derechos del Niño.",
+      "La Declaración Universal de los Derechos Humanos.",
+      "La Carta de Derechos del Niño."
+    ],
+    "correct_answer": "La Declaración de Ginebra de los Derechos del Niño.",
+    "explanation": "Tras la Primera Guerra Mundial, Eglantyne Jebb redactó en 1923 la primera declaración de derechos de la infancia, conocida como la Declaración de Ginebra, que en 1924 fue adoptada por la Sociedad de Naciones como su Carta de los Derechos de la Infancia.",
+    "meta": {
+      "tema": "Marco normativo, familia y centros de atención a la infancia",
+      "original_question_number": 4,
+      "correct_letter": "b"
+    },
+    "correct_index": 1
+  },
+  {
+    "id": "infancia_q5",
+    "type": "single_choice",
+    "question": "¿Puede un menor ser separado de su familia ante una simple sospecha de maltrato?",
+    "options": [
+      "No, solo cuando se constata una amenaza grave a su integridad o bienestar.",
+      "Sí, siempre que la escuela lo solicite.",
+      "Sí, inmediatamente.",
+      "Solo con autorización del vecino."
+    ],
+    "correct_answer": "No, solo cuando se constata una amenaza grave a su integridad o bienestar.",
+    "explanation": "El temario distingue entre situación de riesgo (en la que interviene la administración para eliminar, reducir o compensar dificultades sin tener que separar al menor de su entorno familiar) y situación de desamparo (cuando se dan circunstancias con la suficiente gravedad que supongan una amenaza para la integridad física o mental del menor, como abandono o maltrato físico y/o psicológico continuado), primando en las actuaciones de protección el mantenimiento en la familia de origen siempre que sea posible y positivo para el menor.",
+    "meta": {
+      "tema": "Marco normativo, familia y centros de atención a la infancia",
+      "original_question_number": 5,
+      "correct_letter": "a"
+    },
+    "correct_index": 0
+  },
+  {
+    "id": "infancia_q6",
+    "type": "single_choice",
+    "question": "Según la legislación española de protección de menores, el interés superior del menor significa que:",
+    "options": [
+      "... se priorizará el acogimiento familiar frente al residencial.",
+      "... las medidas se tomarán siempre siguiendo el criterio de los progenitores.",
+      "... los jueces decidirán sin tener en cuenta al menor.",
+      "... las medidas temporales son mejores que las estables."
+    ],
+    "correct_answer": "... se priorizará el acogimiento familiar frente al residencial.",
+    "explanation": "Entre los principios del «interés superior del menor» recogidos en el temario se indica expresamente que, en caso de medida de protección, se priorizará el acogimiento familiar frente al residencial (así como las medidas estables frente a las temporales y las consensuadas frente a las impuestas).",
+    "meta": {
+      "tema": "Marco normativo, familia y centros de atención a la infancia",
+      "original_question_number": 6,
+      "correct_letter": "a"
+    },
+    "correct_index": 0
+  },
+  {
+    "id": "infancia_q7",
+    "type": "single_choice",
+    "question": "¿En qué año fue aprobada por las Cortes la Constitución Española que sirve de base para la normativa infantil en España?",
+    "options": [
+      "1989",
+      "1996",
+      "1978",
+      "2015"
+    ],
+    "correct_answer": "1978",
+    "explanation": "El temario señala que la Constitución Española fue aprobada por las Cortes el 31 de octubre de 1978, constituyendo la norma suprema del ordenamiento jurídico español de la que emana la normativa relativa a la atención y protección a la infancia.",
+    "meta": {
+      "tema": "Marco normativo, familia y centros de atención a la infancia",
+      "original_question_number": 7,
+      "correct_letter": "c"
+    },
+    "correct_index": 2
+  },
+  {
+    "id": "infancia_q8",
+    "type": "single_choice",
+    "question": "Los programas de primera acogida en centros de menores:",
+    "options": [
+      "son recursos dirigidos a la preparación de los menores para el paso a la vida adulta.",
+      "son una solución de urgencia ante situaciones de crisis que requieren la salida inmediata del menor del medio familiar.",
+      "son centros en los que residen los menores con necesidades especiales.",
+      "están diseñados como unidades de convivencia de reducidas dimensiones y estructura similar a la de un hogar."
+    ],
+    "correct_answer": "son una solución de urgencia ante situaciones de crisis que requieren la salida inmediata del menor del medio familiar.",
+    "explanation": "Dentro de los programas de atención en centros residenciales, los programas de primera acogida dan una solución de urgencia ante situaciones de crisis que requieren la salida inmediata del medio familiar y permiten realizar un diagnóstico y derivación hacia otros programas más ajustados a las necesidades del menor.",
+    "meta": {
+      "tema": "Marco normativo, familia y centros de atención a la infancia",
+      "original_question_number": 8,
+      "correct_letter": "b"
+    },
+    "correct_index": 1
+  },
+  {
+    "id": "infancia_q9",
+    "type": "single_choice",
+    "question": "¿Cuál de las siguientes afirmaciones sobre los centros de atención a la infancia es falsa?",
+    "options": [
+      "Pretenden fomentar valores como la tolerancia, el respeto o la igualdad.",
+      "Son todos de carácter permanente (los menores residen allí hasta su emancipación).",
+      "Favorecen el desarrollo físico, intelectual, afectivo, social y moral.",
+      "Existen centros de atención diurna."
+    ],
+    "correct_answer": "Son todos de carácter permanente (los menores residen allí hasta su emancipación).",
+    "explanation": "El internamiento en un centro de menores es una medida extrema y temporal que se aplica solo cuando no existe otra alternativa menos traumática; además, existen centros de atención diurna (como los centros de día) y programas específicos (como los de primera acogida), y la permanencia en un centro debe ser una situación excepcional procurando la reinserción familiar o medidas como el acogimiento o la adopción.",
+    "meta": {
+      "tema": "Marco normativo, familia y centros de atención a la infancia",
+      "original_question_number": 9,
+      "correct_letter": "b"
+    },
+    "correct_index": 1
+  },
+  {
+    "id": "infancia_q10",
+    "type": "single_choice",
+    "question": "Los poderes públicos ejercen la protección a la infancia a través de tres mecanismos. ¿Cuáles?",
+    "options": [
+      "educación, sanción y acogida.",
+      "prevención, detección y reparación de situaciones de riesgo.",
+      "orientación, adopción y supervisión.",
+      "vigilancia, castigo y reinserción."
+    ],
+    "correct_answer": "prevención, detección y reparación de situaciones de riesgo.",
+    "explanation": "El temario indica que los poderes públicos ejercen la protección a la infancia a través de tres mecanismos: la prevención, la detección y la reparación de situaciones de riesgo, estableciendo los servicios y recursos adecuados, el ejercicio de la guarda y la asunción de la tutela en caso de desamparo.",
+    "meta": {
+      "tema": "Marco normativo, familia y centros de atención a la infancia",
+      "original_question_number": 10,
+      "correct_letter": "b"
+    },
+    "correct_index": 1
+  },
+  {
+    "id": "infancia_q11",
+    "type": "single_choice",
+    "question": "El tipo de familia que muestra una falta de sensibilidad e implicación por las necesidades de los demás miembros en cuestiones básicas es:",
+    "options": [
+      "Familias con disciplina democrática",
+      "Familias con disciplina negligente.",
+      "Familias con disciplina autoritaria.",
+      "Familias con disciplina indiferente."
+    ],
+    "correct_answer": "Familias con disciplina negligente.",
+    "explanation": "En el estilo negligente (o de disciplina negligente) se da una baja exigencia parental, dejación de roles parentales, falta de sensibilidad e implicación por las necesidades de los demás miembros (incluso en cuestiones básicas) y falta de expresión afectiva y de comunicación.",
+    "meta": {
+      "tema": "Marco normativo, familia y centros de atención a la infancia",
+      "original_question_number": 11,
+      "correct_letter": "b"
+    },
+    "correct_index": 1
+  },
+  {
+    "id": "infancia_q12",
+    "type": "single_choice",
+    "question": "¿Cuál es el criterio común que define a una unidad familiar?",
+    "options": [
+      "Los vínculos afectivos entre sus miembros.",
+      "La existencia de uno o varios adultos con capacidad de ofrecer cuidados y afecto.",
+      "Ofrecer cuidados y afecto necesarios para desarrollarse.",
+      "Todas las anteriores son correctas."
+    ],
+    "correct_answer": "Todas las anteriores son correctas.",
+    "explanation": "El temario señala que el criterio común que define una unidad familiar son los vínculos afectivos entre sus miembros y la existencia de uno o varios adultos con capacidad de ofrecer los cuidados y el afecto que necesitan los menores para poder desarrollarse.",
+    "meta": {
+      "tema": "Marco normativo, familia y centros de atención a la infancia",
+      "original_question_number": 12,
+      "correct_letter": "d"
+    },
+    "correct_index": 3
+  },
+  {
+    "id": "infancia_q13",
+    "type": "single_choice",
+    "question": "¿Cómo se denomina al tipo de familia que se han formado a partir de otros tipos de familia?",
+    "options": [
+      "Familia reconstruida.",
+      "Familia multiparental.",
+      "Familia monoparental.",
+      "Familia extensa."
+    ],
+    "correct_answer": "Familia reconstruida.",
+    "explanation": "Según el material de estudio, las familias reconstruidas son las que se han formado a partir de otros tipos de familia (por ejemplo, dos familias monoparentales con hijos que forman otra unidad familiar en la que hay una pareja de adultos y los hijos de ambos).",
+    "meta": {
+      "tema": "Marco normativo, familia y centros de atención a la infancia",
+      "original_question_number": 13,
+      "correct_letter": "a"
+    },
+    "correct_index": 0
+  },
+  {
+    "id": "infancia_q14",
+    "type": "single_choice",
+    "question": "¿A qué tipo de indicador pertenece \"manifestar conocimientos y/o conductas sexuales inadecuadas para su edad\"?",
+    "options": [
+      "Indicador físico.",
+      "Indicador de conducta.",
+      "Indicador cognitivo.",
+      "Indicador comportamental."
+    ],
+    "correct_answer": "Indicador comportamental.",
+    "explanation": "Dentro de los indicadores comportamentales del menor, en el apartado de sexualidad, se enumeran expresamente: manifestar angustia ante el hecho de cambiarse de ropa delante de otras personas, manifestar conocimientos y/o conductas sexuales inadecuadas para su edad, utilizar expresiones sexuales inapropiadas para su edad, comportamientos sexuales inusuales con otros niños, con juguetes y consigo mismo, y conductas de seducción con adultos del sexo opuesto.",
+    "meta": {
+      "tema": "Marco normativo, familia y centros de atención a la infancia",
+      "original_question_number": 14,
+      "correct_letter": "d"
+    },
+    "correct_index": 3
+  },
+  {
+    "id": "infancia_q15",
+    "type": "single_choice",
+    "question": "¿A qué tipo de indicador pertenece \"evitar acudir a citas escolares\"?",
+    "options": [
+      "Indicador físico de los padres.",
+      "Indicador emocional.",
+      "Indicador comportamental de los padres.",
+      "Indicador cognitivo de los padres."
+    ],
+    "correct_answer": "Indicador comportamental de los padres.",
+    "explanation": "En los indicadores comportamentales de los padres o cuidadores principales se recogen conductas y actitudes como manifestar su convicción de lo apropiado del uso de métodos punitivos, tener una imagen negativa del niño, crear o manifestar expectativas exageradas hacia él, ser muy exigentes, tender a culpabilizarlo o despreciarlo y evitar acudir a citas escolares.",
+    "meta": {
+      "tema": "Marco normativo, familia y centros de atención a la infancia",
+      "original_question_number": 15,
+      "correct_letter": "c"
+    },
+    "correct_index": 2
+  },
+  {
+    "id": "infancia_q16",
+    "type": "single_choice",
+    "question": "¿Cuál es la institución jurídica de integración familiar que supone la ruptura de vínculos jurídicos anteriores?",
+    "options": [
+      "Guardia y custodia.",
+      "Acogimiento.",
+      "Adopción.",
+      "Tutela."
+    ],
+    "correct_answer": "Adopción.",
+    "explanation": "La adopción es una institución jurídica de integración familiar que, por decisión judicial, crea entre adoptante y adoptado un vínculo de filiación idéntico al de los hijos biológicos, es irrevocable y supone la extinción o ruptura de los vínculos jurídicos anteriores con la familia biológica.",
+    "meta": {
+      "tema": "Marco normativo, familia y centros de atención a la infancia",
+      "original_question_number": 16,
+      "correct_letter": "c"
+    },
+    "correct_index": 2
+  },
+  {
+    "id": "infancia_q17",
+    "type": "single_choice",
+    "question": "¿Cuál de estas necesidades es cognitiva?",
+    "options": [
+      "Necesidad de explorar física y socialmente el entorno.",
+      "Necesidad de tener amigos.",
+      "Necesidad de estar protegido de riesgos reales.",
+      "Necesidad de autonomía."
+    ],
+    "correct_answer": "Necesidad de explorar física y socialmente el entorno.",
+    "explanation": "Las necesidades cognitivas se refieren a las condiciones para conocer y estructurar las experiencias del mundo que rodea al menor, incluyendo la estimulación sensorial, la exploración física y social y la comprensión de la realidad física y social.",
+    "meta": {
+      "tema": "Marco normativo, familia y centros de atención a la infancia",
+      "original_question_number": 17,
+      "correct_letter": "a"
+    },
+    "correct_index": 0
+  },
+  {
+    "id": "infancia_q18",
+    "type": "single_choice",
+    "question": "¿En qué tipo de familias recurren a castigos, amenazas y prohibiciones?",
+    "options": [
+      "Familias con disciplina democrática",
+      "Familias con disciplina negligente.",
+      "Familias con disciplina autoritaria.",
+      "Familias con disciplina permisiva."
+    ],
+    "correct_answer": "Familias con disciplina autoritaria.",
+    "explanation": "El estilo autoritario combina niveles altos de control y exigencia con bajos niveles de afecto y comunicación, imponiendo normas y recurriendo a castigos, amenazas y prohibiciones sin tener en cuenta los intereses o necesidades de los hijos.",
+    "meta": {
+      "tema": "Marco normativo, familia y centros de atención a la infancia",
+      "original_question_number": 18,
+      "correct_letter": "c"
+    },
+    "correct_index": 2
+  },
+  {
+    "id": "infancia_q19",
+    "type": "single_choice",
+    "question": "¿Cuál es el tipo de intervención que se dedica a intervenir con familias en situación de pobreza?",
+    "options": [
+      "Intervenciones de apoyo y asistencia.",
+      "Intervenciones preventivas.",
+      "Intervenciones de servicios alternativos.",
+      "Intervenciones educativas y asistenciales."
+    ],
+    "correct_answer": "Intervenciones educativas y asistenciales.",
+    "explanation": "El temario clasifica los recursos de intervención familiar en tres ejes: (1) intervenciones preventivas (apoyo general e información), (2) intervenciones educativas y asistenciales (dirigidas a familias con necesidades especiales resolubles mediante apoyos o ayudas concretas, como familias monoparentales, mediación familiar, niños disfuncionales en el desarrollo o situación de pobreza) y (3) intervenciones de servicios alternativos (situaciones de crisis).",
+    "meta": {
+      "tema": "Marco normativo, familia y centros de atención a la infancia",
+      "original_question_number": 19,
+      "correct_letter": "d"
+    },
+    "correct_index": 3
+  },
+  {
+    "id": "infancia_q20",
+    "type": "single_choice",
+    "question": "¿Cuál es la necesidad relacionada con las necesidades biológicas?",
+    "options": [
+      "Necesidad de expresión emocional.",
+      "Necesidad de tener actividad física.",
+      "Necesidad de participación y autonomía progresiva.",
+      "Necesidad de comprensión de la realidad física y social."
+    ],
+    "correct_answer": "Necesidad de tener actividad física.",
+    "explanation": "Las necesidades físico-biológicas (o biológicas) hacen referencia a las condiciones necesarias para la subsistencia y un desarrollo físico saludable, entre las que el temario incluye la alimentación, la actividad física, la temperatura adecuada, la higiene, la protección de riesgos reales, la salud y el sueño.",
+    "meta": {
+      "tema": "Marco normativo, familia y centros de atención a la infancia",
+      "original_question_number": 20,
+      "correct_letter": "b"
+    },
+    "correct_index": 1
+  },
+  {
+    "id": "infancia_q21",
+    "type": "single_choice",
+    "question": "El documento que elabora la persona responsable de la tutoría del menor cuando está próximo a terminar su estancia en el centro de menores, se denomina:",
+    "options": [
+      "Informe de derivación.",
+      "Informe de seguimiento.",
+      "Informe final.",
+      "Informe de evaluación inicial."
+    ],
+    "correct_answer": "Informe final.",
+    "explanation": "Entre los documentos que completan el expediente individual de cada menor, el temario define el informe final como el documento que elabora la persona responsable de la tutoría del menor cuando está próximo a terminar su estancia en el centro de menores.",
+    "meta": {
+      "tema": "Marco normativo, familia y centros de atención a la infancia",
+      "original_question_number": 21,
+      "correct_letter": "c"
+    },
+    "correct_index": 2
+  },
+  {
+    "id": "infancia_q22",
+    "type": "single_choice",
+    "question": "Según el Proyecto Educativo Individualizado, los objetivos que pretenden mejorar la autonomía en cuidados personales, pertenecen al:",
+    "options": [
+      "Área escolar.",
+      "Área social.",
+      "Área familiar.",
+      "Área personal."
+    ],
+    "correct_answer": "Área personal.",
+    "explanation": "Dentro del área personal del Proyecto Educativo Individualizado, el temario incluye explícitamente el ámbito físico y de la salud, concretamente la autonomía en cuidados personales (junto con otros ámbitos como autonomía en las obligaciones, expresión y vinculación afectiva o autonomía en el manejo de recursos e independencia).",
+    "meta": {
+      "tema": "Marco normativo, familia y centros de atención a la infancia",
+      "original_question_number": 22,
+      "correct_letter": "d"
+    },
+    "correct_index": 3
+  },
+  {
+    "id": "infancia_q23",
+    "type": "single_choice",
+    "question": "¿En qué documento de planificación del centro se incluye una descripción del centro?",
+    "options": [
+      "La Programación Anual.",
+      "El Proyecto Educativo de Centro.",
+      "El Reglamento de Régimen Interior.",
+      "El Proyecto Educativo Individualizado."
+    ],
+    "correct_answer": "El Proyecto Educativo de Centro.",
+    "explanation": "En la estructura del Proyecto Educativo de Centro, el apartado Descripción del centro recoge los datos identificativos, situación geográfica, tipo de centro, recursos principales en infraestructuras, dotación de personal, recursos materiales y financieros y recursos del contorno.",
+    "meta": {
+      "tema": "Marco normativo, familia y centros de atención a la infancia",
+      "original_question_number": 23,
+      "correct_letter": "b"
+    },
+    "correct_index": 1
+  },
+  {
+    "id": "infancia_q24",
+    "type": "single_choice",
+    "question": "¿En qué documento de planificación del centro se incluye un apartado en el que debe aparecer el calendario de reuniones previsto para la Comisión Educativa?",
+    "options": [
+      "El Proyecto Educativo Individualizado.",
+      "La Programación Anual.",
+      "El Proyecto Educativo de Centro.",
+      "El Reglamento de Régimen Interior."
+    ],
+    "correct_answer": "La Programación Anual.",
+    "explanation": "La estructura de la Programación Anual incluye la Programación de reuniones educativas, donde se debe recoger el calendario de reuniones previsto tanto para la Comisión Educativa como para cualquier otro equipo de trabajo constituido en el centro.",
+    "meta": {
+      "tema": "Marco normativo, familia y centros de atención a la infancia",
+      "original_question_number": 24,
+      "correct_letter": "b"
+    },
+    "correct_index": 1
+  },
+  {
+    "id": "infancia_q25",
+    "type": "single_choice",
+    "question": "En el Proyecto Educativo Individualizado, cuando se valora la cooperación familiar, se pretende comprobar si la familia cumple objetivos como los siguientes. Indica el que NO es correcto.",
+    "options": [
+      "Aportar información del comportamiento del menor durante la salida.",
+      "Decirle al hijo o hija que lo quieren mucho.",
+      "Mostrar interés por recibir información del menor.",
+      "Establecer propuestas de intervención conjuntas."
+    ],
+    "correct_answer": "Decirle al hijo o hija que lo quieren mucho.",
+    "explanation": "Para valorar la cooperación familiar en el área familiar del Proyecto Educativo Individualizado, el temario señala objetivos como mostrar interés por recibir información del menor, aportar información del comportamiento del menor durante la salida y establecer propuestas de intervención conjuntas. Expresar afecto al hijo no es un indicador de cooperación con el centro.",
+    "meta": {
+      "tema": "Marco normativo, familia y centros de atención a la infancia",
+      "original_question_number": 25,
+      "correct_letter": "b"
+    },
+    "correct_index": 1
+  },
+  {
+    "id": "infancia_q26",
+    "type": "single_choice",
+    "question": "En el caso del educador o educadora, la evaluación inicial consiste en recoger información sobre las características del grupo en cuestión en relación a aspectos como los siguientes. Indica cuál NO corresponde.",
+    "options": [
+      "Valor los posibles conflictos que se pueden dar entre los menores.",
+      "Identificar el número de menores, sexo y edad.",
+      "Reconocer la dinámica del grupo y momento de incorporación de cada menor.",
+      "Identificar la situación legal de cada menor."
+    ],
+    "correct_answer": "Valor los posibles conflictos que se pueden dar entre los menores.",
+    "explanation": "En el temario se detalla que en la evaluación inicial el educador o educadora debe identificar el número de menores, su sexo y edad; identificar la situación legal de cada menor; y reconocer la dinámica del grupo y momento de incorporación de cada menor (mencionando «posibles conflictos» dentro de esa dinámica grupal).",
+    "meta": {
+      "tema": "Marco normativo, familia y centros de atención a la infancia",
+      "original_question_number": 26,
+      "correct_letter": "a"
+    },
+    "correct_index": 0
+  },
+  {
+    "id": "infancia_q27",
+    "type": "single_choice",
+    "question": "Indica cuál de las siguientes afirmaciones es correcta.",
+    "options": [
+      "El internamiento en un centro de menores es una medida temporal que se aplica cuando no hay otra alternativa.",
+      "El internamiento en un centro de menores siempre se aplica como primera medida cuando se produce una situación de desamparo.",
+      "El internamiento en un centro de menores siempre es permanente hasta que el menor cumple la mayoría de edad.",
+      "El internamiento en un centro de menores es una medida permanente que se aplica cuando no hay otra alternativa."
+    ],
+    "correct_answer": "El internamiento en un centro de menores es una medida temporal que se aplica cuando no hay otra alternativa.",
+    "explanation": "El temario establece que el internamiento en un centro de menores es una medida extrema que debe contemplarse siempre como una situación temporal y aplicarse únicamente cuando no exista otra alternativa menos traumática.",
+    "meta": {
+      "tema": "Marco normativo, familia y centros de atención a la infancia",
+      "original_question_number": 27,
+      "correct_letter": "a"
+    },
+    "correct_index": 0
+  },
+  {
+    "id": "infancia_q28",
+    "type": "single_choice",
+    "question": "El Proyecto Educativo de Centro es:",
+    "options": [
+      "El instrumento que permite adecuar la intervención educativa a las características y circunstancias de cada persona.",
+      "El instrumento que permite concretar las intenciones del proyecto educativo para cada curso.",
+      "El documento que recoge los objetivos de la intervención educativa, las áreas de actuación en las que se concretan esos objetivos y los recursos necesarios para su desarrollo.",
+      "El documento de funcionamiento interno en el que se especifican las normas de convivencia que regulan la vida del centro."
+    ],
+    "correct_answer": "El documento que recoge los objetivos de la intervención educativa, las áreas de actuación en las que se concretan esos objetivos y los recursos necesarios para su desarrollo.",
+    "explanation": "El temario define el Proyecto Educativo de Centro como el documento que estructura la vida cotidiana del centro estableciendo los objetivos de la intervención educativa, las áreas de actuación en las que se concretan y los recursos (humanos y materiales) necesarios para su desarrollo.",
+    "meta": {
+      "tema": "Marco normativo, familia y centros de atención a la infancia",
+      "original_question_number": 28,
+      "correct_letter": "c"
+    },
+    "correct_index": 2
+  },
+  {
+    "id": "infancia_q29",
+    "type": "single_choice",
+    "question": "El Proyecto Educativo Individualizado se estructura en los siguientes apartados:",
+    "options": [
+      "Datos de identificación, Objetivos, Estrategias metodológicas y Recursos.",
+      "Datos de identificación, Objetivos, Contenidos, Actividades y tiempos, Recursos y Evaluación",
+      "Datos de identificación, Objetivos, Metodología, Actividades y Evaluación.",
+      "Datos de identificación, Contenidos, Actividades, Estrategias metodológicas, Recursos y Evaluación."
+    ],
+    "correct_answer": "Datos de identificación, Objetivos, Contenidos, Actividades y tiempos, Recursos y Evaluación",
+    "explanation": "El temario enumera expresamente los seis apartados en los que se estructura el Proyecto Educativo Individualizado: Datos de identificación, Objetivos, Contenidos, Actividades y tiempos, Recursos y Evaluación.",
+    "meta": {
+      "tema": "Marco normativo, familia y centros de atención a la infancia",
+      "original_question_number": 29,
+      "correct_letter": "b"
+    },
+    "correct_index": 1
+  },
+  {
+    "id": "infancia_q30",
+    "type": "single_choice",
+    "question": "El Proyecto Educativo Individualizado hace referencia a cuatro áreas de intervención:",
+    "options": [
+      "Áreas socioafectiva, laboral, escolar y personal.",
+      "Áreas social, familiar, escolar y relacional.",
+      "Áreas personal, familiar, escolar y social.",
+      "Áreas familiar, laboral, personal y educativa."
+    ],
+    "correct_answer": "Áreas personal, familiar, escolar y social.",
+    "explanation": "El temario indica que el Proyecto Educativo Individualizado se refiere a cuatro áreas de intervención: área personal, área familiar, área escolar y área social.",
+    "meta": {
+      "tema": "Marco normativo, familia y centros de atención a la infancia",
+      "original_question_number": 30,
+      "correct_letter": "c"
+    },
+    "correct_index": 2
+  }
+
+  ]
+}
